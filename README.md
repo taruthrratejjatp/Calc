@@ -107,6 +107,7 @@ function result(){
 }
 ```
 ## OUTPUT:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/08f59b3f-5e24-4da5-86e3-ac0aed1c2732" />
 
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
