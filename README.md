@@ -35,7 +35,7 @@ Calculator html:
     </head>
     <body>
         <div class="taru">
-            <input type="text" id="a1" disabled>
+            <input type="text" id="a1">
             <br></br>
             <button onclick="AC()">AC</button>
             <button onclick="AppendNumber('1')">1</button>
