@@ -72,15 +72,6 @@ body
     padding: 10px; 
     text-align: center; 
 }
-.taru button
-{
-  width: 52px;
-  height: 45px;
-  margin: 4px;
-  font-size: 18px;
-  border-radius: 15px;
-  
-}
 .taru
 {
   
